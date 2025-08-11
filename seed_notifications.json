@@ -1,0 +1,20 @@
+[
+  {
+    "packageName": "com.whatsapp",
+    "title": "John",
+    "text": "Can we meet tomorrow at 5 PM?",
+    "timestamp": 1690000000000
+  },
+  {
+    "packageName": "com.gmail",
+    "title": "Invoice",
+    "text": "Your invoice #1234 is ready",
+    "timestamp": 1690001000000
+  },
+  {
+    "packageName": "com.amazon",
+    "title": "Delivery",
+    "text": "Your package is out for delivery",
+    "timestamp": 1690002000000
+  }
+]
